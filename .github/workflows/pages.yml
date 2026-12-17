@@ -25,6 +25,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Generate artwork share pages
+        run: python3 scripts/build_artwork_pages.py
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
