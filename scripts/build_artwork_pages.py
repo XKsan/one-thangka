@@ -38,7 +38,7 @@ for work in works:
     print(f"Optimized {source_rel} -> {optimized_rel} ({optimized.stat().st_size:,} bytes)")
 
 # The deployed JSON points to optimized files; repository source data stays unchanged.
-DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 for work in works:
     if work.get("status") != "published":
@@ -61,7 +61,7 @@ for work in works:
     image_url = SITE + str(work.get("image", "")).lstrip("/")
     page_url = SITE + f"works/{work_id}/"
 
-    page = template.replace("<head>", '<head>\\n<base href="../../">', 1)
+    page = template.replace("<head>", '<head>\n<base href="../../">', 1)
     page = page.replace(
         '<meta name="description" content="ONE THANGKA — Artwork archive.">',
         f'<meta name="description" content="{meta(description)}">'
@@ -84,12 +84,12 @@ for work in works:
     )
     page = page.replace(
         '<meta property="og:site_name" content="ONE THANGKA">',
-        '<meta property="og:site_name" content="ONE THANGKA">\\n'
-        f'<meta property="og:url" content="{meta(page_url)}">\\n'
-        '<meta name="twitter:card" content="summary_large_image">\\n'
-        f'<meta name="twitter:title" content="{meta(page_title)}">\\n'
-        f'<meta name="twitter:description" content="{meta(description)}">\\n'
-        f'<meta name="twitter:image" content="{meta(image_url)}">\\n'
+        '<meta property="og:site_name" content="ONE THANGKA">\n'
+        f'<meta property="og:url" content="{meta(page_url)}">\n'
+        '<meta name="twitter:card" content="summary_large_image">\n'
+        f'<meta name="twitter:title" content="{meta(page_title)}">\n'
+        f'<meta name="twitter:description" content="{meta(description)}">\n'
+        f'<meta name="twitter:image" content="{meta(image_url)}">\n'
         f'<link rel="canonical" href="{meta(page_url)}">'
     )
 
