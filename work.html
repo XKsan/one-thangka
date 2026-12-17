@@ -29,7 +29,8 @@
  const $=id=>document.getElementById(id);
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const params=new URLSearchParams(location.search);
- const pathMatch=location.pathname.match(/\/works\/([^/]+)\/?$/);\n const id=params.get("id") || (pathMatch ? decodeURIComponent(pathMatch[1]) : null);
+ const pathMatch=location.pathname.match(/\/works\/([^/]+)\/?$/);
+ const id=params.get("id") || (pathMatch ? decodeURIComponent(pathMatch[1]) : null);
  try{
   if(!id) throw new Error("未指定作品编号");
   const response=await fetch("data/works.json",{cache:"no-store"});
@@ -59,7 +60,7 @@
   const previous=others.filter(w=>Number(w.id)<Number(work.id)).pop();
   const next=others.find(w=>Number(w.id)>Number(work.id));
   $("content").innerHTML=
-   '<section class="hero"><div class="art-wrap"><img class="art" src="'+esc(work.image||"")+'" alt="'+esc(work.alt||work.title)+'"></div>'+
+   '<section class="hero"><div class="art-wrap"><img class="art" src="'+esc(work.image||"")+'" alt="'+esc(work.alt||work.title)+'" loading="eager" fetchpriority="high" decoding="async"></div>'+
    '<div class="info"><div class="eyebrow">ONE THANGKA · '+esc(work.id)+'</div><h1>'+esc(work.title)+'</h1><div class="en-title">'+esc(work.englishTitle||"")+'</div>'+
    '<div class="artist">ARTIST / '+esc(work.artist||"")+(work.artistEnglish?" · "+esc(work.artistEnglish):"")+'</div>'+
    '<div class="facts">'+facts.map(f=>'<div class="fact"><div class="fact-label">'+esc(f[0])+'</div><div class="fact-value">'+esc(f[1])+'</div></div>').join("")+'</div>'+
