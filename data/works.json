@@ -1,5 +1,5 @@
 {
-  "featuredId": "001",
+  "featuredId": "002",
   "works": [
     {
       "id": "001",
@@ -21,7 +21,7 @@
       ],
       "technique": "传统手工绘制、矿物设色与金绘",
       "status": "published",
-      "featured": true,
+      "featured": false,
       "articleTitle": "一件历时五年的私人珍藏",
       "articleEnglishTitle": "A Private Work Five Years in the Making",
       "chineseArticle": [
@@ -64,21 +64,48 @@
         "Palden Lhamo holds an important place in Tibetan Buddhist tradition as a revered protective deity. Her wrathful form carries symbolic associations with the protection of the Dharma, the overcoming of obstacles and the safeguarding of wisdom. A thangka is therefore more than a painting: it is also a visual expression of religious understanding, cultural knowledge and spiritual meaning.",
         "Created over five years and retained in the artist's private collection, this work records an important passage in Tsering Gya's artistic journey. Its significance rests in the time invested, the practice of traditional craftsmanship, the use of precious materials and the artist's distinctive vision. It is a work to be approached slowly: first as a complete composition, then through its details, and finally through the years of dedication held within it."
       ]
+    },
+    {
+      "id": "002",
+      "title": "绿度母",
+      "englishTitle": "Green Tara",
+      "artist": "才让加",
+      "artistEnglish": "Tsering Gya",
+      "dimensions": "100 × 70 cm",
+      "materials": [
+        "布面",
+        "矿物颜料",
+        "金"
+      ],
+      "image": "assets/green-tara.png",
+      "status": "published",
+      "featured": true,
+      "articleTitle": "绿度母",
+      "articleEnglishTitle": "Green Tara",
+      "chineseArticle": [
+        {
+          "type": "lead",
+          "text": "绿度母，是藏传佛教艺术中极具代表性的女性本尊形象。她象征慈悲、智慧与救度的力量，也承载着对众生离苦得安、获得护佑的深切愿望。在传统信仰与艺术表达中，绿度母不仅代表温柔的慈悲，也体现着一种积极、迅疾而坚定的行动力量。"
+        },
+        {
+          "type": "paragraph",
+          "text": "画面中央，绿度母安住于莲座之上，身体姿态舒展而从容，右腿自然向外伸展，既保有端庄稳定的仪轨之美，又呈现出随时回应众生祈愿的灵动感。面容宁静，神情柔和而清明，双手所呈现的施予与护持姿态，使整尊造像在庄严之外，更显亲近与慈悲。"
+        },
+        {
+          "type": "paragraph",
+          "text": "作品的构图并未止于主尊本身。围绕绿度母展开的花卉、祥云、瑞兽及其他造像，共同构成繁复而有秩序的画面空间。细密的装饰与丰富的色彩，使视觉层次逐渐展开，而中央主尊始终保持清晰、稳定的精神重心。传统手工布面上的矿物颜料与金绘相互映衬，在色彩、线条与装饰细节之间，呈现出热贡唐卡绘画细腻、严谨而富有生命力的艺术语言。"
+        },
+        {
+          "type": "pull",
+          "text": "绿度母的慈悲，不只是宁静的守护，也是一种随时回应、给予力量的愿行。"
+        }
+      ],
+      "englishArticle": [
+        "Green Tara is one of the most recognizable female figures in Tibetan Buddhist art. She embodies compassion, wisdom, and the power of liberation. In the traditional Buddhist understanding, her presence represents not only gentle protection, but also the readiness to respond swiftly and decisively to the suffering of sentient beings.",
+        "Seated upon a lotus throne, the central figure appears poised and composed, with her right leg naturally extended. This posture brings together the dignity of sacred iconography and a subtle sense of movement. Her serene expression conveys clarity and compassion, while the gestures of her hands express giving and protection. The overall presence is both majestic and approachable.",
+        "The composition extends beyond the central figure. Intricate flowers, clouds, auspicious animals, and surrounding sacred imagery create a richly layered visual world. Their ornamental details and varied colors frame the principal figure without diminishing its visual and spiritual focus. Painted on traditional cloth with mineral pigments and gold, the work reflects the precision, patience, and refined decorative language of traditional Rebgong thangka painting.",
+        "The compassion of Green Tara is not merely a quiet presence of protection, but a living commitment to respond and bring strength to all beings."
+      ]
     }
-  ],
-  "next": {
-    "id": "002",
-    "title": "绿度母",
-    "englishTitle": "Green Tara",
-    "artist": "才让加",
-    "artistEnglish": "Tsering Gya",
-    "dimensions": "100 × 70 cm",
-    "materials": [
-      "布面",
-      "矿物颜料",
-      "金"
-    ],
-    "image": "assets/green-tara.png",
-    "status": "preview"
-  }
+  ]
 }
