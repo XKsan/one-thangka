@@ -83,17 +83,39 @@ footer{border-top:1px solid var(--line);padding-top:16px;display:flex;justify-co
 </section>
 
 <section class="section archive" id="archive">
-<div class="section-head"><div><div class="section-kicker">02 / COLLECTION</div><h2 class="section-title">作品档案</h2><div class="section-en">The archive</div></div><div class="section-index">01 WORK · AND GROWING</div></div>
-<div class="archive-list">
-<a class="archive-item" href="#today">
-<div class="archive-no">NO. 001</div>
-<div class="archive-thumb"><img src="assets/palden-lhamo.webp" alt="吉祥天母作品缩略图"></div>
-<div><div class="archive-name">吉祥天母</div><div class="archive-sub">Palden Lhamo</div></div>
-<div class="archive-tag">CURRENT WORK ↗</div>
-</a>
-</div>
+<div class="section-head"><div><div class="section-kicker">02 / COLLECTION</div><h2 class="section-title">作品档案</h2><div class="section-en">The archive</div></div><div class="section-index" id="archive-count">LOADING ARCHIVE</div></div>
+<div class="archive-list" id="archive-list"><p class="desc">正在载入作品档案…</p></div>
 </section>
 <footer><div>ONE THANGKA / A DAILY ENCOUNTER WITH HIMALAYAN ART</div><div>每日一幅 · 静观其艺</div></footer>
 </div>
-</body>
+
+<script>
+(async function loadArchive(){
+  const list = document.getElementById("archive-list");
+  const count = document.getElementById("archive-count");
+  try {
+    const response = await fetch("data/works.json", {cache:"no-store"});
+    if (!response.ok) throw new Error("Archive data unavailable");
+    const data = await response.json();
+    const works = (data.works || []).filter(work => work.status === "published").sort((a,b) => Number(b.id)-Number(a.id));
+    count.textContent = String(works.length).padStart(2,"0") + " WORKS · AND GROWING";
+    if (!works.length) {
+      list.innerHTML = '<p class="desc">作品档案正在整理中。</p>';
+      return;
+    }
+    list.innerHTML = works.map(work => {
+      const image = String(work.image || "").replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
+      const title = String(work.title || "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+      const english = String(work.englishTitle || "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+      const alt = String(work.alt || title).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+      const current = work.featured ? "CURRENT WORK ↗" : "VIEW WORK ↗";
+      return '<a class="archive-item" href="#today"><div class="archive-no">NO. ' + work.id + '</div><div class="archive-thumb"><img loading="lazy" src="' + image + '" alt="' + alt + '"></div><div><div class="archive-name">' + title + '</div><div class="archive-sub">' + english + '</div></div><div class="archive-tag">' + current + '</div></a>';
+    }).join("");
+  } catch (error) {
+    count.textContent = "ARCHIVE";
+    list.innerHTML = '<p class="desc">作品档案暂时无法载入，请稍后刷新。</p>';
+  }
+})();
+</script>
+\n</body>
 </html>
