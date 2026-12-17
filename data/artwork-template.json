@@ -1,0 +1,39 @@
+{
+  "id": "003",
+  "title": "作品中文名称",
+  "englishTitle": "English Title",
+  "artist": "才让加",
+  "artistEnglish": "Tsering Gya",
+  "image": "assets/image-name.jpg",
+  "alt": "作品图片描述",
+  "dimensions": "100 × 70 cm",
+  "creationPeriod": "",
+  "collectionStatus": "",
+  "support": "传统手工布面",
+  "materials": [
+    "传统手工布面",
+    "矿物颜料",
+    "金"
+  ],
+  "technique": "传统手工绘制",
+  "status": "preview",
+  "featured": false,
+  "articleTitle": "",
+  "articleEnglishTitle": "",
+  "chineseArticle": [
+    {
+      "type": "lead",
+      "text": "作品中文介绍。"
+    },
+    {
+      "text": "作品艺术审美、绘画技艺、材料与文化内涵。"
+    },
+    {
+      "type": "pull",
+      "text": "作品核心表达。"
+    }
+  ],
+  "englishArticle": [
+    "English artwork introduction."
+  ]
+}
