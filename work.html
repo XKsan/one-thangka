@@ -29,7 +29,7 @@
  const $=id=>document.getElementById(id);
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const params=new URLSearchParams(location.search);
- const pathMatch=location.pathname.match(/\\/works\\/([^/]+)\\/?$/);\n const id=params.get("id") || (pathMatch ? decodeURIComponent(pathMatch[1]) : null);
+ const pathMatch=location.pathname.match(/\/works\/([^/]+)\/?$/);\n const id=params.get("id") || (pathMatch ? decodeURIComponent(pathMatch[1]) : null);
  try{
   if(!id) throw new Error("未指定作品编号");
   const response=await fetch("data/works.json",{cache:"no-store"});
