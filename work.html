@@ -29,7 +29,7 @@
  const $=id=>document.getElementById(id);
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const params=new URLSearchParams(location.search);
- const id=params.get("id");
+ const pathMatch=location.pathname.match(/\\/works\\/([^/]+)\\/?$/);\n const id=params.get("id") || (pathMatch ? decodeURIComponent(pathMatch[1]) : null);
  try{
   if(!id) throw new Error("未指定作品编号");
   const response=await fetch("data/works.json",{cache:"no-store"});
@@ -66,8 +66,8 @@
    '<a class="inquire" href="mailto:tbmax.in@hotmail.com?subject='+encodeURIComponent("ONE THANGKA - "+(work.englishTitle||work.title))+'">PRIVATE COLLECTION INQUIRY</a></div></section>'+
    '<article class="article"><div class="article-head"><div class="label">THE STORY BEHIND THE WORK</div><h2>'+esc(work.articleTitle||work.title)+'</h2><div class="sub">'+esc(work.englishTitle||"")+' · '+esc(work.artistEnglish||"")+'</div></div><div class="cn-body">'+chinese+'</div></article>'+
    (english?'<section class="en-article"><div class="label" style="text-align:center">ENGLISH EDITION</div><h2>'+esc(work.articleEnglishTitle||work.englishTitle||"")+'</h2><div class="en-body">'+english+'</div></section>':"")+
-   '<nav class="work-nav">'+(previous?'<a href="work.html?id='+encodeURIComponent(previous.id)+'">← '+esc(previous.title)+' / '+esc(previous.englishTitle||"")+'</a>':'<span></span>')+
-   (next?'<a href="work.html?id='+encodeURIComponent(next.id)+'" style="text-align:right">'+esc(next.title)+' / '+esc(next.englishTitle||"")+' →</a>':'<a href="./#archive" style="text-align:right">VIEW ALL WORKS →</a>')+'</nav>';
+   '<nav class="work-nav">'+(previous?'<a href="works/'+encodeURIComponent(previous.id)+'/">← '+esc(previous.title)+' / '+esc(previous.englishTitle||"")+'</a>':'<span></span>')+
+   (next?'<a href="works/'+encodeURIComponent(next.id)+'/" style="text-align:right">'+esc(next.title)+' / '+esc(next.englishTitle||"")+' →</a>':'<a href="./#archive" style="text-align:right">VIEW ALL WORKS →</a>')+'</nav>';
  }catch(error){
   $("content").innerHTML='<section class="error"><h1>作品暂不可用</h1><p>'+esc(error.message)+'</p><a class="back" href="./">返回首页</a></section>';
   console.error(error);
