@@ -1,0 +1,16 @@
+{
+  "works": [
+    {
+      "id": "001",
+      "title": "吉祥天母",
+      "englishTitle": "Palden Lhamo",
+      "image": "assets/palden-lhamo.webp",
+      "alt": "吉祥天母唐卡作品",
+      "description": "传统造像法度与细密绘制语言，在层叠云焰、丰沛色彩与繁复细节之间，构成一幅庄严而富有张力的画面。",
+      "englishDescription": "A meeting of traditional iconography and meticulous craftsmanship. Layered clouds, vivid pigments and intricate details give the work its solemn presence and visual intensity.",
+      "materials": ["传统手工画布", "天然矿物颜料", "金绘细节"],
+      "status": "published",
+      "featured": true
+    }
+  ]
+}
