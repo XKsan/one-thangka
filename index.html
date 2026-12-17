@@ -1,32 +1,62 @@
 <!doctype html>
-<html lang="zh-CN"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101319">
-<meta name="description" content="ONE THANGKA — 一日一幅。今日作品：吉祥天母 Palden Lhamo。">
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#e9e7e1">
+<meta name="description" content="ONE THANGKA — 一日一幅。每日呈现一件喜马拉雅唐卡作品。">
 <title>ONE THANGKA — 吉祥天母</title>
 <style>
-:root{--bg:#101319;--paper:#e8e2d7;--muted:#9b988f;--line:rgba(232,226,215,.2);--gold:#b69a6b}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--paper);font-family:Arial,"Noto Serif SC","Songti SC",serif}
-.shell{max-width:1500px;margin:auto;padding:26px 5vw 34px}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}
-.brand{font:600 12px Arial,sans-serif;letter-spacing:.25em}.brand span{display:block;color:var(--muted);font:11px/1.8 "Songti SC",serif;letter-spacing:.18em}
-.edition{font:10px/1.7 Arial,sans-serif;letter-spacing:.18em;color:var(--muted);text-align:right}
-main{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(280px,.55fr);gap:5vw;align-items:center;padding:5vh 0 4vh}
-.art-wrap{min-height:70vh;display:flex;align-items:center;justify-content:center;background:#171b22}
-.art{display:block;max-height:78vh;max-width:100%;width:auto;height:auto;object-fit:contain}
-.info{padding:20px 0}.eyebrow{font:10px Arial,sans-serif;letter-spacing:.24em;color:var(--gold)}
-h1{font-size:clamp(38px,5.2vw,76px);font-weight:400;line-height:1.12;letter-spacing:.06em;margin:24px 0 10px}
-.en-title{font:italic 19px Georgia,serif;color:#c9b99d}.rule{width:44px;height:1px;background:var(--gold);margin:34px 0}
-.desc{font-size:15px;line-height:2.05;color:#c8c2b8;max-width:28em}.desc.en{font:14px/1.9 Georgia,serif;color:#a9a49b;margin-top:18px}
-.contact{display:inline-flex;gap:18px;margin-top:34px;padding:13px 0;border-bottom:1px solid var(--gold);font:11px Arial,sans-serif;letter-spacing:.18em}
-.contact:after{content:"↗";font-size:16px;color:var(--gold)}
-footer{border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font:10px/1.7 Arial,sans-serif;letter-spacing:.12em}
-@media(max-width:760px){.shell{padding:20px}.edition{font-size:9px}main{display:flex;flex-direction:column;align-items:stretch;gap:28px;padding:28px 0}.art-wrap{min-height:0;padding:10px}.art{max-height:68vh;width:100%}.info{padding:0 4px}h1{margin-top:16px}.rule{margin:24px 0}footer{flex-direction:column;gap:5px}}
-</style></head><body><div class="shell">
-<header><a class="brand" href="#">ONE THANGKA<span>一日一幅 · AN ARTWORK A DAY</span></a><div class="edition">DAILY ARTWORK<br>NO. 001</div></header>
-<main><div class="art-wrap"><img class="art" src="assets/palden-lhamo.webp" alt="吉祥天母唐卡作品"></div>
-<section class="info"><div class="eyebrow">TODAY'S THANGKA · 001</div><h1>吉祥天母</h1><div class="en-title">Palden Lhamo</div><div class="rule"></div>
-<p class="desc">一幅承载着传统造像法度与细密绘制语言的唐卡作品。层叠的云焰、丰富的色彩与繁复的细节，共同构成画面强烈而庄严的视觉秩序。</p>
-<p class="desc en">A traditional thangka shaped by disciplined iconography and meticulous craftsmanship. Layered clouds, vivid colours and intricate details create a powerful and solemn visual presence.</p>
-<a class="contact" href="mailto:tbmax.in@hotmail.com?subject=ONE%20THANGKA%20-%20Palden%20Lhamo">ENQUIRE ABOUT THIS WORK</a></section></main>
+:root{--bg:#e9e7e1;--ink:#20201d;--muted:#77756e;--line:rgba(32,32,29,.22);--accent:#8c7652;--serif:"Bodoni 72","Didot","Times New Roman","Songti SC",serif;--cn:"Songti SC","STSong","Noto Serif CJK SC",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--cn);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:1px solid var(--accent);outline-offset:5px}
+.shell{max-width:1760px;margin:auto;padding:30px 4.2vw 26px}
+header{display:flex;justify-content:space-between;align-items:flex-start;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.brand{display:inline-block;font:600 12px/1 var(--serif);letter-spacing:.28em}
+.brand span{display:block;margin-top:9px;font:11px/1.4 var(--cn);letter-spacing:.18em;color:var(--muted)}
+.edition{text-align:right;font:10px/1.8 Arial,sans-serif;letter-spacing:.2em;color:var(--muted)}
+main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.65fr);gap:7vw;align-items:center;padding:5.5vh 0 6vh;min-height:calc(100vh - 150px)}
+.art-wrap{height:min(76vh,900px);display:flex;align-items:center;justify-content:center;overflow:hidden;background:transparent}
+.art{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.info{max-width:470px;padding:24px 0 24px}
+.eyebrow{font:10px/1.5 Arial,sans-serif;letter-spacing:.25em;color:var(--accent);text-transform:uppercase}
+h1{font:400 clamp(52px,6.2vw,92px)/1.05 var(--cn);letter-spacing:.035em;margin:28px 0 8px}
+.en-title{font:italic 22px/1.3 var(--serif);color:#69665f;letter-spacing:.015em}
+.rule{width:34px;height:1px;background:var(--accent);margin:38px 0 30px}
+.desc{font:15px/2.05 var(--cn);letter-spacing:.035em;color:#494841;margin:0;max-width:27em}
+.desc.en{font:15px/1.85 var(--serif);letter-spacing:.01em;color:#77736b;margin-top:22px}
+.contact{display:inline-flex;align-items:center;gap:30px;margin-top:42px;padding:15px 0 13px;border-bottom:1px solid var(--ink);font:10px/1 Arial,sans-serif;letter-spacing:.2em;transition:color .25s,border-color .25s}
+.contact:after{content:"↗";font:18px/1 var(--serif);transition:transform .25s}
+.contact:hover{color:var(--accent);border-color:var(--accent)}
+.contact:hover:after{transform:translate(3px,-3px)}
+footer{border-top:1px solid var(--line);padding-top:16px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font:9px/1.8 Arial,sans-serif;letter-spacing:.16em}
+@media(min-width:1500px){.shell{padding-left:5vw;padding-right:5vw}main{gap:8vw}}
+@media(max-width:760px){.shell{padding:22px 20px 24px}header{padding-bottom:15px}.brand{font-size:11px}.edition{font-size:9px}main{display:flex;flex-direction:column;align-items:stretch;gap:28px;padding:28px 0 38px;min-height:0}.art-wrap{height:66vh;min-height:390px;margin:0 -4px}.art{width:100%;height:100%}.info{padding:0 2px}h1{font-size:clamp(48px,13vw,68px);margin-top:20px}.en-title{font-size:20px}.rule{margin:27px 0 23px}.desc{font-size:14px}.desc.en{font-size:15px;margin-top:16px}.contact{margin-top:30px}footer{font-size:8px;letter-spacing:.1em;flex-direction:column;gap:5px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header>
+<a class="brand" href="#">ONE THANGKA<span>一日一幅 · AN ARTWORK A DAY</span></a>
+<div class="edition">DAILY ARTWORK<br>NO. 001</div>
+</header>
+<main>
+<div class="art-wrap"><img class="art" src="assets/palden-lhamo.webp" alt="吉祥天母唐卡作品"></div>
+<section class="info">
+<div class="eyebrow">TODAY'S THANGKA &nbsp; / &nbsp; 001</div>
+<h1>吉祥天母</h1>
+<div class="en-title">Palden Lhamo</div>
+<div class="rule"></div>
+<p class="desc">传统造像法度与细密绘制语言，在层叠云焰、丰沛色彩与繁复细节之间，构成一幅庄严而富有张力的画面。</p>
+<p class="desc en">A meeting of traditional iconography and meticulous craftsmanship. Layered clouds, vivid pigments and intricate details give the work its solemn presence and visual intensity.</p>
+<a class="contact" href="mailto:tbmax.in@hotmail.com?subject=ONE%20THANGKA%20-%20Palden%20Lhamo">ENQUIRE ABOUT THIS WORK</a>
+</section>
+</main>
 <footer><div>ONE THANGKA / A DAILY ENCOUNTER WITH HIMALAYAN ART</div><div>每日一幅 · 静观其艺</div></footer>
-</div></body></html>
+</div>
+</body>
+</html>
