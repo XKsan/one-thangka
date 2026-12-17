@@ -12,13 +12,37 @@
       "creationPeriod": "历时五年完成",
       "collectionStatus": "艺术家私人珍藏之作",
       "support": "传统手工布面",
-      "pigments": ["珍贵古矿物颜料", "朱砂"],
-      "materials": ["传统手工布面", "珍贵古矿物颜料", "朱砂", "黄金"],
+      "pigments": [
+        "珍贵古矿物颜料",
+        "朱砂"
+      ],
+      "materials": [
+        "传统手工布面",
+        "珍贵古矿物颜料",
+        "朱砂",
+        "黄金"
+      ],
       "technique": "传统手工绘制、矿物设色与金绘",
       "description": "才让加大师历时五年完成的私人珍藏之作。作品绘于传统手工布面，使用珍贵古矿物颜料、朱砂与黄金，凝聚艺术家长期潜修的技艺、审美与心血。",
       "englishDescription": "A privately treasured work by Tsering Gya, completed over five years on traditional cloth using precious ancient mineral pigments, cinnabar and gold. It embodies the artist's sustained study, craftsmanship and individual artistic vision.",
       "status": "published",
       "featured": true
     }
-  ]
+  ],
+  "next": {
+    "id": "002",
+    "title": "绿度母",
+    "englishTitle": "Green Tara",
+    "artist": "才让加",
+    "artistEnglish": "Tsering Gya",
+    "dimensions": "100 × 70 cm",
+    "support": "布面",
+    "materials": [
+      "布面",
+      "矿物颜料",
+      "金"
+    ],
+    "image": "assets/green-tara.webp",
+    "status": "preview"
+  }
 }
