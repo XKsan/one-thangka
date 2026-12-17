@@ -100,7 +100,7 @@ header{display:flex;justify-content:space-between;align-items:center;padding:6px
     const archive = works.filter(w => w.status === "published").sort((a,b) => Number(b.id) - Number(a.id));
     $("archive-count").textContent = String(archive.length).padStart(2,"0") + " WORKS";
     $("archive-list").innerHTML = archive.length ? archive.map(w =>
-      '<a class="archive-item" href="work.html?id=' + encodeURIComponent(w.id) + '"><div class="archive-thumb"><img loading="lazy" src="' + esc(w.image) + '" alt="' + esc(w.alt || w.title) + '"></div><div class="archive-name">' + esc(w.title) + '</div><div class="archive-sub">' + esc(w.englishTitle) + '</div></a>'
+      '<a class="archive-item" href="works/' + encodeURIComponent(w.id) + '/"><div class="archive-thumb"><img loading="lazy" src="' + esc(w.image) + '" alt="' + esc(w.alt || w.title) + '"></div><div class="archive-name">' + esc(w.title) + '</div><div class="archive-sub">' + esc(w.englishTitle) + '</div></a>'
     ).join("") : "<p>作品档案正在整理中。</p>";
   } catch (error) {
     $("work-title").textContent = "作品资料暂时无法载入";
